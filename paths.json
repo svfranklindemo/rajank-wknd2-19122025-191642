@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/rajank-Projects/language-masters/en:/",
+    "/content/rajank-Projects/language-masters/en/:/en/",
+    "/content/rajank-Projects/language-masters/fr/:/fr/",
+    "/content/rajank-Projects/language-masters/fr:/fr",
+    "/content/rajank-Projects/language-masters/es/:/es/",
+    "/content/rajank-Projects/language-masters/es:/es",
+    "/content/rajank-Projects/language-masters/ja/:/ja/",
+    "/content/rajank-Projects/language-masters/ja:/ja",
+    "/content/rajank-Projects/language-masters/de/:/de/",
+    "/content/rajank-Projects/language-masters/de:/de",
+    "/content/rajank-Projects/configuration:/.helix/config.json",
+    "/content/rajank-Projects/metadata:/metadata.json",
+    "/content/rajank-Projects/redirects:/redirects.json",
+    "/content/rajank-Projects/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/rajank-Projects/",
+    "/content/dam/rajank-Projects/"
   ]
 }
